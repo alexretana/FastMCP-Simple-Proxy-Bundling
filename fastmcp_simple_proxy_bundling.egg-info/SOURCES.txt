@@ -1,0 +1,8 @@
+README.md
+main.py
+pyproject.toml
+fastmcp_simple_proxy_bundling.egg-info/PKG-INFO
+fastmcp_simple_proxy_bundling.egg-info/SOURCES.txt
+fastmcp_simple_proxy_bundling.egg-info/dependency_links.txt
+fastmcp_simple_proxy_bundling.egg-info/requires.txt
+fastmcp_simple_proxy_bundling.egg-info/top_level.txt

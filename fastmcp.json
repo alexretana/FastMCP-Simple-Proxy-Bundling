@@ -1,0 +1,24 @@
+{
+  "$schema": "https://gofastmcp.com/public/schemas/fastmcp.json/v1.json",
+  "environment": {
+    "type": "uv",
+    "python": ">=3.10", 
+    "dependencies": [
+      "fastmcp"
+    ]
+  },
+  "deployment": {
+    "transport": "sse",
+    "log_level": "DEBUG"
+  },
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp", "--api-key", "YOUR_API_KEY"]
+    },
+    "playwright": {
+      "command": "npx", 
+      "args": ["@playwright/mcp@latest"]
+    }
+  }
+}

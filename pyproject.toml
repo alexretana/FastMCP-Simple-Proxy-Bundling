@@ -1,0 +1,9 @@
+[project]
+name = "fastmcp-simple-proxy-bundling"
+version = "0.1.0"
+description = "A tutorial repository to demonstrate how to use fastmcp to bundle multiple mcps into one endpoint"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=1.0.0",
+]
