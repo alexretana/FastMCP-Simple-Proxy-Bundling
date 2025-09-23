@@ -11,15 +11,15 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 # Install Node.js since the MCP servers (Context7 and Playwright) require it
-RUN curl -fsSL https://deb.nodesource.com/setup_18.x | bash - \
-    && apt-get install -y nodejs
+RUN curl -fsSL https://deb.nodesource.com/setup_18.x | bash - && \
+    apt-get install -y nodejs
 
 # Copy the project files
 COPY . .
 
 # Install Python dependencies using uv (faster than pip)
-RUN pip install uv \
-    && uv pip install -r requirements.txt
+RUN pip install uv && \
+    uv pip install --system -r requirements.txt
 
 # Expose the default FastMCP port
 EXPOSE 53456

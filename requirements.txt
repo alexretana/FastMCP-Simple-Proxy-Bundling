@@ -124,9 +124,10 @@ python-dotenv==1.1.1
     # via
     #   fastmcp
     #   pydantic-settings
+    # Windows only
+pywin32==311; sys_platform == "win32"
 python-multipart==0.0.20
     # via mcp
-pywin32==311
     # via mcp
 pyyaml==6.0.2
     # via jsonschema-path

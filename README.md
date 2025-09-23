@@ -26,7 +26,7 @@ You can also run this project using Docker:
 1. Build and run with Docker:
    ```bash
    docker build -t fastmcp-proxy .
-   docker run -p 8000:8000 fastmcp-proxy
+   docker run -p 53456:53456 fastmcp-proxy
    ```
 
 2. Or use Docker Compose:
