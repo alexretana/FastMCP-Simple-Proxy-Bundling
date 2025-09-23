@@ -6,7 +6,6 @@ This project demonstrates how to use FastMCP to bundle multiple MCPs into one en
 
 - `mcp-proxy.py`: Contains the FastMCP proxy configuration that bundles multiple MCP servers
 - `fastmcp.json`: Configuration file for FastMCP environment and deployment settings
-- `main.py`: Entry point for running the FastMCP proxy server
 
 ## Setup
 
@@ -20,6 +19,21 @@ This project demonstrates how to use FastMCP to bundle multiple MCPs into one en
    fastmcp run fastmcp.json
    ```
 
+## Docker Setup
+
+You can also run this project using Docker:
+
+1. Build and run with Docker:
+   ```bash
+   docker build -t fastmcp-proxy .
+   docker run -p 8000:8000 fastmcp-proxy
+   ```
+
+2. Or use Docker Compose:
+   ```bash
+   docker-compose up
+   ```
+
 ## Configuration
 
 The proxy is configured to connect to the following MCP servers:
@@ -27,3 +41,5 @@ The proxy is configured to connect to the following MCP servers:
 - Playwright MCP
 
 You can modify the `mcp-proxy.py` file to add or remove MCP servers as needed.
+
+**Note:** The Context7 MCP server requires an API key. You'll need to replace `YOUR_API_KEY` in the `fastmcp.json` file with your actual Context7 API key.

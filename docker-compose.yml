@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  fastmcp-proxy:
+    build: .
+    ports:
+      - "53456:53456"
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONPATH=/app
+    command: fastmcp run fastmcp.json
