@@ -24,5 +24,5 @@ RUN pip install uv && \
 # Expose the default FastMCP port
 EXPOSE 53456
 
-# Run the FastMCP proxy
-CMD ["fastmcp", "run", "fastmcp.json"]
+# Run the FastMCP proxy with explicit HTTP transport
+CMD ["fastmcp", "run", "fastmcp.json", "--transport", "http", "--host", "0.0.0.0", "--port", "53456"]
